@@ -67,13 +67,6 @@ Full detail: [`00-Overview/How-The-Agent-Works.md`](00-Overview/How-The-Agent-Wo
 - **Design notes stay current-state-only.** All history (builds, fixes, errors) goes into `04-Logs/`, kept as separate files by kind so the agent never has to re-read a bloated changelog just to check a workflow's current design.
 - **Naming**: workflow requests are `WR-<date>-<seq>`, built workflows are `WF-<date>-<seq>`, matching JSON filenames.
 
-## Security / privacy note before sharing your filled-in copy
-
-If you publish your own working copy of this vault (not the template), scrub before pushing to GitHub:
-- Any real credential IDs, channel IDs, webhook URLs, or API keys accidentally left in `03-Generated-Workflows/JSON/*.json` (this template uses `REPLACE_WITH_*` placeholders — keep that pattern).
-- Any personal/business data referenced in problem statements or design notes.
-- Your actual `n8n` instance URL if it's non-public.
-
 ## License
 
 MIT — use, fork, and adapt freely for your own n8n agent brain.
